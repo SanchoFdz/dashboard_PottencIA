@@ -1,8 +1,6 @@
 {
  "modo": "calendario",
- "orden_cur": 24321,
- "orden_prev": 24320,
- "parciales": [
-  24322
- ]
+ "orden_cur": 24322,
+ "orden_prev": 24321,
+ "parciales": []
 }
